@@ -2,7 +2,7 @@
 
 > A modern, glassmorphism-styled developer portfolio built with pure HTML & CSS — no frameworks, no dependencies.
 
-**Live Site →** [balrajukonne2629.github.io](https://balrajukonne2629.github.io)
+**Live Site →** [balrajukonne2629.github.io](https://balrajukonne2629.github.io/CV/)
 
 ---
 
