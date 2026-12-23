@@ -93,5 +93,5 @@ filters.forEach(btn=>btn.onclick=()=>{
   filterProjects()
 })
 search.oninput = filterProjects
-filterProjects()
+if(search.value) filterProjects()
 

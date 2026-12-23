@@ -227,7 +227,14 @@ dialog h3{font-size:26px}
 .open-story{position:absolute;inset:0;border-radius:inherit}
 .open-story:focus-visible{outline:3px solid var(--blue);outline-offset:-4px}
 @media screen{
+  /* Keep offscreen sections searchable while deferring their layout until needed. */
+  #work article{content-visibility:auto;contain-intrinsic-block-size:auto 580px;overflow-clip-margin:12px}
+  #journey{content-visibility:auto;contain-intrinsic-block-size:auto 1800px;overflow-clip-margin:40px}
+  .case section:nth-of-type(n+2){content-visibility:auto;contain-intrinsic-block-size:auto 580px}
   #catalog > div{content-visibility:auto;contain-intrinsic-block-size:auto 52px}
+  @media(max-width:900px){
+    #journey{contain-intrinsic-block-size:auto 3000px}
+  }
   @media(max-width:800px){
     #catalog > div{contain-intrinsic-block-size:auto 150px}
   }
