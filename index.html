@@ -42,11 +42,13 @@
   ]
 }
 </script>
-<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css?v=3.0.0">
-<script defer src="site.js"></script>
+<link rel="preload" href="assets/DMSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=3.1.0">
+<link rel="icon" href="assets/mark.svg">
+<script defer src="site.js?v=3.1.0"></script>
 </head>
 <body id="top">
-<header><nav><a class="logo" href="#top" aria-label="Balraju Konne home">BK<span>.</span></a>
+<header><nav><a class="logo" href="#top" aria-label="BK. Balraju Konne home">BK<span>.</span></a>
 <a href="#work">Work</a><a href="#journey">Journey</a><a href="#archive">Archive</a><a class="contact-link" href="#contact">Contact ↗</a></nav></header>
 <main>
 <section class="hero">
@@ -55,9 +57,9 @@
 <h2>Full-stack developer <em>&amp;</em> IT student</h2>
 <p>I build tools for everyday problems, from tracking study sessions across devices to saving family recipes in the cook’s own words.</p>
 <div class="actions"><a class="primary" href="#work">Explore my work <span>↓</span></a><a class="social" href="https://github.com/Balrajukonne2629" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.4.7-4.1-1.4-4.1-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.4 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.4-5.5-6a4.7 4.7 0 0 1 1.3-3.2c-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2a4.7 4.7 0 0 1 1.3 3.2c0 4.6-2.8 5.7-5.5 6 .5.4.9 1.2.9 2.4v3.1c0 .3.2.7.8.6A12 12 0 0 0 12 .5"/></svg></a>
-<a class="social" href="https://www.linkedin.com/in/balraju-konne" aria-label="LinkedIn"><b>in</b></a>
+<a class="social" href="https://www.linkedin.com/in/balraju-konne" aria-label="LinkedIn"><b aria-hidden="true"></b></a>
 <a class="social" href="mailto:balrajukonne@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg></a></div></div>
-<button class="machine" aria-label="Play Snake"><img src="assets/studio.svg" alt=""><span>Play snake!<svg viewBox="0 0 80 55"><path d="M75 3Q74 46 6 44m14 -11L5 44l15 8" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span></button>
+<button class="machine" aria-label="Play Snake"><img src="assets/studio.svg" width="540" height="460" fetchpriority="high" alt=""><span>Play snake!<svg viewBox="0 0 80 55"><path d="M75 3Q74 46 6 44m14 -11L5 44l15 8" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span></button>
 </section>
 <aside class="teams" aria-label="Hackathon highlights">
 <a href="https://github.com/Balrajukonne2629/customer-support-env"><small>National finalist</small><strong>Meta PyTorch Hackathon ↗</strong>Team lead · 3 members</a>
@@ -66,14 +68,14 @@
 </aside>
 <section id="work"><div class="heading"><h2>Selected work<span>.</span></h2><a href="#archive">Project archive ↓</a></div>
 <div class="grid"><article>
-<a class="cover study" href="roost.html" aria-label="Explore the Roost case study"><img src="assets/roost-dashboard.png" alt=""><img src="assets/roost-timer.png" alt=""></a>
+<a class="cover study" href="roost.html" aria-label="Explore the Roost case study"><img src="assets/roost-dashboard.webp" srcset="assets/roost-dashboard-small.webp 512w, assets/roost-dashboard.webp 1024w" sizes="(max-width:800px) 70vw, (min-width:1360px) 444px, 33vw" width="1024" height="640" loading="lazy" decoding="async" alt=""><img src="assets/roost-timer.webp" srcset="assets/roost-timer-small.webp 225w, assets/roost-timer.webp 450w" sizes="(max-width:800px) 20vw, (min-width:1360px) 125px, 9vw" width="450" height="1000" loading="lazy" decoding="async" alt=""></a>
 <small>Windows &amp; Android &nbsp; / &nbsp; July 2026–present</small>
 <h3>Roost Academic</h3><p>We built five versions of a study app, then started fresh. Now we’re working on keeping one study session consistent across devices and teams.</p>
 <div class="stack">React · Supabase · Capacitor · Tauri</div>
 <div class="links"><a class="read" href="roost.html">Case study →</a><a href="https://github.com/Balrajukonne2629/Roost">Original code ↗</a></div>
 </article>
 <article>
-<button class="cover food" aria-label="Read the Andaaz Se story"><div class="recipe"><small>FAMILY RECIPES &nbsp; / &nbsp; 01</small><b>Gajar ka halwa</b><div>“Thoda sa ghee”</div><hr>“Ek mutthi kaaju”<hr><svg viewBox="0 0 90 130"><path fill="#d86020" d="M23 44Q45 18 64 52Q59 77 8 122Q10 71 23 44Z"/><path fill="#4d7442" d="M43 36Q34 -10 54 4L55 32Q72 -9 79 14L61 33Q104 26 74 42L59 44Z"/><path stroke="#763b20" stroke-width="2" d="m19 60 13 6m-18 10 8 4m20 -4 8 4M29 93l6 3"/></svg></div></button>
+<div class="cover food"><div class="recipe"><small>FAMILY RECIPES &nbsp; / &nbsp; 01</small><b>Gajar ka halwa</b><div>“Thoda sa ghee”</div><hr>“Ek mutthi kaaju”<hr><svg viewBox="0 0 90 130"><path fill="#d86020" d="M23 44Q45 18 64 52Q59 77 8 122Q10 71 23 44Z"/><path fill="#4d7442" d="M43 36Q34 -10 54 4L55 32Q72 -9 79 14L61 33Q104 26 74 42L59 44Z"/><path stroke="#763b20" stroke-width="2" d="m19 60 13 6m-18 10 8 4m20 -4 8 4M29 93l6 3"/></svg></div><button class="open-story" aria-label="Read the Andaaz Se story"></button></div>
 <small>Voice & AI &nbsp; / &nbsp; Dec 2026</small>
 <h3>Andaaz Se</h3><p>A family recipe archive that keeps “thoda sa ghee” in the cook’s own words.</p><div class="stack">React · Flask · AWS Lambda · DynamoDB</div>
 <div class="links"><button class="read">Build story →</button><a href="https://andaaz-se-r16b6t.amplify.app/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/winter-hacks">GitHub ↗</a></div>
@@ -83,7 +85,7 @@
 <div class="links"><a href="https://andaaz-se-r16b6t.amplify.app/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/winter-hacks">GitHub ↗</a></div></dialog>
 </article>
 <article>
-<button class="cover c1" aria-label="Read the Network Auditor story"><div class="audit"><small>● ● ●　 &nbsp; audit.log</small><b>Configuration audit</b>✓ &nbsp; Cisco IOS-XE parsed<br>✓ &nbsp; Controls mapped<br>✓ &nbsp; Report generated</div></button>
+<div class="cover c1"><div class="audit"><small>● ● ●　 &nbsp; audit.log</small><b>Configuration audit</b>✓ &nbsp; Cisco IOS-XE parsed<br>✓ &nbsp; Controls mapped<br>✓ &nbsp; Report generated</div><button class="open-story" aria-label="Read the Network Auditor story"></button></div>
 <small>Security &nbsp; / &nbsp; Sep–Oct 2026</small>
 <h3>Network Auditor</h3><p>An offline audit tool that turns network configurations into findings a reviewer can trace.</p><div class="stack">FastAPI · Python · React · SQLite</div>
 <div class="links"><button class="read">Build story →</button><a href="https://balrajukonne2629.github.io/SIH2026-PS155/">Project site ↗</a><a href="https://github.com/Balrajukonne2629/SIH2026-PS155">GitHub ↗</a></div>
@@ -93,7 +95,7 @@
 <div class="links"><a href="https://balrajukonne2629.github.io/SIH2026-PS155/">Project site ↗</a><a href="https://github.com/Balrajukonne2629/SIH2026-PS155">GitHub ↗</a></div></dialog>
 </article>
 <article>
-<button class="cover space" aria-label="Read the Dead Signal story"><div class="signal"><small>CONSOLE 03 &nbsp; // &nbsp; CREW LINK</small><b>DEAD SIGNAL</b><svg viewBox="0 0 300 50"><path d="M0 25h45l12 -9 7 12 6 -22 6 37 8 -18h64l4 -8 9 18 8 -30 8 36 9 -16h55l5 -7 6 10 6 -4h42" fill="none" stroke="currentColor" stroke-width="3"/></svg>04:00 &nbsp; • &nbsp; SYSTEMS OFFLINE</div></button>
+<div class="cover space"><div class="signal"><small>CONSOLE 03 &nbsp; // &nbsp; CREW LINK</small><b>DEAD SIGNAL</b><svg viewBox="0 0 300 50"><path d="M0 25h45l12 -9 7 12 6 -22 6 37 8 -18h64l4 -8 9 18 8 -30 8 36 9 -16h55l5 -7 6 10 6 -4h42" fill="none" stroke="currentColor" stroke-width="3"/></svg>04:00 &nbsp; • &nbsp; SYSTEMS OFFLINE</div><button class="open-story" aria-label="Read the Dead Signal story"></button></div>
 <small>Multiplayer &nbsp; / &nbsp; Oct 2026</small>
 <h3>Dead Signal</h3><p>A four-minute co-op game where no player has enough information to fix the station alone.</p><div class="stack">React · Node.js · WebSockets</div>
 <div class="links"><button class="read">Build story →</button><a href="https://github.com/Balrajukonne2629/DEAD-SIGNAL">GitHub ↗</a></div>
@@ -103,7 +105,7 @@
 <div class="links"><a href="https://github.com/Balrajukonne2629/DEAD-SIGNAL">GitHub ↗</a></div></dialog>
 </article>
 <article>
-<button class="cover c0" aria-label="Read the Career Companion story"><div class="plan"><small>✦ &nbsp; Your learning roadmap</small><strong>Backend Developer</strong><span>30 days　　　 60 days　　　 90 days</span><i></i>Python　　　 REST APIs　　　 Deploy</div></button>
+<div class="cover c0"><div class="plan"><small>✦ &nbsp; Your learning roadmap</small><strong>Backend Developer</strong><span>30 days　　　 60 days　　　 90 days</span><i></i>Python　　　 REST APIs　　　 Deploy</div><button class="open-story" aria-label="Read the Career Companion story"></button></div>
 <small>Applied AI &nbsp; / &nbsp; Jul–Nov 2026</small>
 <h3>Career Companion</h3><p>A five-stage career guide that turns a student’s skills into three possible paths and a 90-day plan.</p><div class="stack">React · Flask · IBM watsonx.ai</div>
 <div class="links"><button class="read">Build story →</button><a href="https://agentic-career-companion.balrajukonne.cv/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/agentic-career-companion">GitHub ↗</a></div>
@@ -113,7 +115,7 @@
 <div class="links"><a href="https://agentic-career-companion.balrajukonne.cv/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/agentic-career-companion">GitHub ↗</a></div></dialog>
 </article>
 <article>
-<button class="cover c2" aria-label="Read the Eventra story"><div class="ticket">✳ &nbsp; Eventra <hr><small>ADMIT ONE　 /　 CAMPUS FEST</small></div></button>
+<div class="cover c2"><div class="ticket">✳ &nbsp; Eventra <hr><small>ADMIT ONE　 /　 CAMPUS FEST</small></div><button class="open-story" aria-label="Read the Eventra story"></button></div>
 <small>Campus life &nbsp; / &nbsp; Apr–Jun 2026</small>
 <h3>Eventra</h3><p>A place for college clubs to publish events, contact faculty and take team registrations.</p><div class="stack">Next.js · Express · MongoDB</div>
 <div class="links"><button class="read">Build story →</button><a href="https://eventra-platform.vercel.app/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/eventra-platform">GitHub ↗</a></div>
@@ -123,7 +125,7 @@
 <div class="links"><a href="https://eventra-platform.vercel.app/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/eventra-platform">GitHub ↗</a></div></dialog>
 </article></div></section><section id="journey"><div class="heading"><h2>My journey<span>.</span></h2><a href="https://leetcode.com/u/balrajukonne/">LeetCode ↗</a></div>
 <div class="bio"><div>
-<figure class="portrait"><img src="assets/balraju.png" alt="Balraju Konne" width="960" height="1088" loading="lazy"><figcaption>Balraju Konne</figcaption></figure>
+<figure class="portrait"><img src="assets/balraju.webp" decoding="async" alt="Balraju Konne" width="960" height="1088" loading="lazy"><figcaption>Balraju Konne</figcaption></figure>
 <h3>I just like building things.</h3>
 <p>My favorite part of a solo project is getting to build the whole thing myself. I can start with an idea, design the screens, write the code behind them and see if what I made is actually useful. That’s why there are so many projects on my GitHub.</p>
 <p>Hackathons give me a different kind of challenge. I’ve led most of the teams I’ve competed with, from a two-person team at CyberForge to a three-person team at the Meta PyTorch Hackathon.</p>

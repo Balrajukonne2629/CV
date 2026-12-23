@@ -1,5 +1,5 @@
 const game = document.querySelector('#game')
-const ctx = game.querySelector('canvas').getContext('2d')
+let ctx
 const label = game.querySelector('p')
 const directions = [[-1,0],[0,-1],[0,1],[1,0]]
 let snake, food, timer, direction, queued, finished
@@ -56,9 +56,13 @@ game.onkeydown=e=>{
   if(i>=0){ e.preventDefault(); steer(i) }
 }
 game.onclose=()=>clearInterval(timer)
-document.querySelector('.machine').onclick=()=>{reset();game.showModal()}
+document.querySelector('.machine').onclick=()=>{
+  ctx ??= game.querySelector('canvas').getContext('2d')
+  reset()
+  game.showModal()
+}
 document.querySelectorAll('article').forEach(card=>{
-  card.querySelectorAll('button.read,button.cover').forEach(btn=>btn.onclick=()=>card.querySelector('dialog').showModal())
+  card.querySelectorAll('button.read,.open-story').forEach(btn=>btn.onclick=()=>card.querySelector('dialog').showModal())
 })
 document.querySelectorAll('dialog').forEach(d=>{
   d.querySelector('.close').onclick=()=>d.close()

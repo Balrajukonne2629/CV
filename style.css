@@ -1,5 +1,5 @@
-@font-face{font-family:DM;src:url(assets/DMSans.ttf);font-weight:100 1000;font-display:swap}
-@font-face{font-family:Pen;src:url(assets/Caveat.ttf);font-display:swap}
+@font-face{font-family:DM;src:url(assets/DMSans.woff2) format('woff2');font-weight:100 1000;font-display:swap}
+@font-face{font-family:Pen;src:url(assets/Caveat.woff2) format('woff2');font-display:swap}
 *{box-sizing:border-box}
 :root{--blue:#244fff;--ink:#171819;--paper:#faf9f4;--line:#d6d6cd;scroll-behavior:smooth}
 body{margin:auto;background:var(--paper);color:var(--ink);font:16px DM,Arial,sans-serif}
@@ -31,7 +31,7 @@ p{color:#535556;font-size:17px;line-height:1.65;margin:15px 0 24px}
 .social:hover b{background:var(--blue)}
 .machine{position:relative;isolation:isolate;width:100%;transition:transform .25s}
 .machine:before{content:"";position:absolute;inset:-8%;background:radial-gradient(#afb1ac 1px,transparent 1.2px) center/17px 17px;mask-image:radial-gradient(ellipse,#000 30%,transparent 72%);z-index:-1}
-.machine img{display:block;width:100%}
+.machine img{display:block;height:auto;width:100%}
 .machine:hover{transform:rotate(-2deg)}
 .machine span{position:absolute;top:7%;right:0;font:clamp(21px,2.1vw,30px) Pen;transform:rotate(9deg)}
 .machine svg{position:absolute;top:100%;right:20%;width:62%}
@@ -183,7 +183,7 @@ dialog h3{font-size:26px}
 
 
 .study{position:relative;isolation:isolate;overflow:hidden}
-.study img{position:absolute;box-shadow:0 12px 28px #19347236;transition:transform .3s}
+.study img{position:absolute;height:auto;box-shadow:0 12px 28px #19347236;transition:transform .3s}
 .study img:first-child{width:78%;left:6%;top:15%;border-radius:10px}
 .study img:last-child{width:22%;right:7%;top:9%;border-radius:16px;border:4px solid #14151a}
 .cover.study:hover img{transform:translateY(-4%)}
@@ -200,7 +200,7 @@ dialog h3{font-size:26px}
 .case section{display:grid;grid-template-columns:36% 1fr;gap:6%}
 .case section h2{font-size:clamp(32px,3.5vw,46px)}
 .case section p:first-child{margin-top:0}
-.case h4{font-size:22px}
+.case h3{margin:0;letter-spacing:normal;font-size:22px}
 .versions{padding:0;list-style:none}
 .versions li{border-top:1px solid var(--line);padding-top:16px}
 .versions time{float:right;font-size:14px}
@@ -222,4 +222,13 @@ dialog h3{font-size:26px}
 .devices div{padding:10px}
 .devices b{font-size:14px}
 .example .primary{padding:0 9px;font-size:14px}
+}
+.social b::before{content:"in"}
+.open-story{position:absolute;inset:0;border-radius:inherit}
+.open-story:focus-visible{outline:3px solid var(--blue);outline-offset:-4px}
+@media screen{
+  #catalog > div{content-visibility:auto;contain-intrinsic-block-size:auto 52px}
+  @media(max-width:800px){
+    #catalog > div{contain-intrinsic-block-size:auto 150px}
+  }
 }

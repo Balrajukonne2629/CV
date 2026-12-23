@@ -12,10 +12,12 @@
 <meta property="og:image" content="https://www.balrajukonne.cv/assets/roost-dashboard.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Five versions of a student workspace, a fresh build and the challenge of synchronizing one study session across devices.">
-<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css?v=3.0.0">
+<link rel="preload" href="assets/DMSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=3.1.0">
+<link rel="icon" href="assets/mark.svg">
 </head>
 <body class="case" id="top">
-<header><nav><a class="logo" href="index.html" aria-label="Balraju Konne home">BK<span>.</span></a><a href="index.html#work">← All work</a><a class="contact-link" href="index.html#contact">Contact ↗</a></nav></header>
+<header><nav><a class="logo" href="index.html" aria-label="BK. Balraju Konne home">BK<span>.</span></a><a href="index.html#work">← All work</a><a class="contact-link" href="index.html#contact">Contact ↗</a></nav></header>
 <main>
 <div class="intro">
 <small>Case study by <a href="index.html#journey">Balraju Konne</a> &nbsp; / &nbsp; Windows + Android &nbsp; / &nbsp; In development</small>
@@ -23,13 +25,13 @@
 <p>Start studying on a laptop. Take a break on a phone. When you get back to the laptop, which device knows how much time you’ve actually studied?</p>
 </div>
 <figure class="showcase">
-<div class="study"><img src="assets/roost-dashboard.png" alt="Roost dashboard with a weekly goal and three teammates showing different study states"><img src="assets/roost-timer.png" alt="Mobile focus timer with a subject field, checkpoints and team presence"></div>
+<div class="study"><img src="assets/roost-dashboard.webp" srcset="assets/roost-dashboard-small.webp 512w, assets/roost-dashboard.webp 1024w" sizes="(min-width:1186px) 796px, 70vw" width="1024" height="640" fetchpriority="high" alt="Roost dashboard with a weekly goal and three teammates showing different study states"><img src="assets/roost-timer.webp" srcset="assets/roost-timer-small.webp 225w, assets/roost-timer.webp 450w" sizes="(min-width:1186px) 224px, 20vw" width="450" height="1000" decoding="async" alt="Mobile focus timer with a subject field, checkpoints and team presence"></div>
 <figcaption>Dashboard and focus timer from the rebuild, captured with test accounts. <a href="assets/roost-dashboard.png">Desktop ↗</a> <a href="assets/roost-timer.png">Mobile ↗</a></figcaption>
 </figure>
 <section><h2>Why start over<span>?</span></h2><div>
 <p>Our first app gave small study groups a timer, shared tasks and a place for notes. We kept improving it through five documented versions. By v5 we had packaged it for both Windows and Android.</p>
 <p>The next step was to let a student belong to several groups. A student might work on a project with one team and prepare for exams with another. Switching teams shouldn’t move a running session or count the same hour twice.</p>
-<h4>My part</h4>
+<h3>My part</h3>
 <p>I used what I’d learned from the first app to decide what we needed to change. I worked through architecture options with LLMs and used coding agents to help implement the rebuild. One choice we made was to keep the timer attached to the team where it started, even when the student switches views.</p>
 </div></section>
 <section><h2>Five versions<span>.</span></h2><div>
