@@ -1,668 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-
-  <!-- ═══════════════════════════════════════════════════════
-       PAGE SETUP
-       → Edit <title> tag and meta description here
-  ════════════════════════════════════════════════════════ -->
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Balraju Konne — MERN Stack Developer</title>
-  <meta name="description" content="Portfolio of Balraju Konne, B.Tech IT student at CBIT, Hyderabad. MERN Stack Developer." />
-
-  <!-- ═══════════════════════════════════════════════════════
-       FONTS
-       → Bricolage Grotesque (headings) + DM Sans (body)
-  ════════════════════════════════════════════════════════ -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
-
-  <!-- ═══════════════════════════════════════════════════════
-       STYLESHEET  →  All visual styling lives in style.css
-  ════════════════════════════════════════════════════════ -->
-  <link rel="stylesheet" href="style.css" />
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balraju Konne — Software Projects & Field Notes</title>
+<meta name="description" content="Balraju Konne, a full-stack developer at CBIT Hyderabad. Explore working apps, AI agents and offline security tools.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css?v=3.0.0">
+<script defer src="site.js"></script>
 </head>
-<body>
+<body id="top">
+<header><nav><a class="logo" href="#top" aria-label="Balraju Konne home">BK<span>.</span></a>
+<a href="#work">Work</a><a href="#journey">Journey</a><a href="#archive">Archive</a><a class="contact-link" href="#contact">Contact ↗</a></nav></header>
+<main>
+<section class="hero">
+<div><div class="status">Hyderabad, India</div>
+<h1>Balraju Konne<span>.</span></h1>
+<h2>Full-stack developer <em>&amp;</em> IT student</h2>
+<p>I build tools for everyday problems, from tracking study sessions across devices to saving family recipes in the cook’s own words.</p>
+<div class="actions"><a class="primary" href="#work">Explore my work <span>↓</span></a><a class="social" href="https://github.com/Balrajukonne2629" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.4.7-4.1-1.4-4.1-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.4 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.4-5.5-6a4.7 4.7 0 0 1 1.3-3.2c-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2a4.7 4.7 0 0 1 1.3 3.2c0 4.6-2.8 5.7-5.5 6 .5.4.9 1.2.9 2.4v3.1c0 .3.2.7.8.6A12 12 0 0 0 12 .5"/></svg></a>
+<a class="social" href="https://www.linkedin.com/in/balraju-konne" aria-label="LinkedIn"><b>in</b></a>
+<a class="social" href="mailto:balrajukonne@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg></a></div></div>
+<button class="machine" aria-label="Play Snake"><img src="assets/studio.svg" alt=""><span>Play snake!<svg viewBox="0 0 80 55"><path d="M75 3Q74 46 6 44m14 -11L5 44l15 8" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span></button>
+</section>
+<aside class="teams" aria-label="Hackathon highlights">
+<a href="https://github.com/Balrajukonne2629/customer-support-env"><small>National finalist</small><strong>Meta PyTorch Hackathon ↗</strong>Team lead · 3 members</a>
+<a href="#cyberforge"><small>Mitigata × Hack2skill</small><strong>CyberForge ↓</strong>Team lead · 2 members</a>
+<a href="https://github.com/Balrajukonne2629/SIH2026-PS155"><small>Cleared internal round</small><strong>Smart India Hackathon ↗</strong>Team of 6</a>
+</aside>
+<section id="work"><div class="heading"><h2>Selected work<span>.</span></h2><a href="#archive">Project archive ↓</a></div>
+<div class="grid"><article>
+<a class="cover study" href="roost.html" aria-label="Explore the Roost case study"><img src="assets/roost-dashboard.png" alt=""><img src="assets/roost-timer.png" alt=""></a>
+<small>Windows &amp; Android &nbsp; / &nbsp; July 2026–present</small>
+<h3>Roost Academic</h3><p>We built five versions of a study app, then started fresh. Now we’re working on keeping one study session consistent across devices and teams.</p>
+<div class="stack">React · Supabase · Capacitor · Tauri</div>
+<div class="links"><a class="read" href="roost.html">Case study →</a><a href="https://github.com/Balrajukonne2629/Roost">Original code ↗</a></div>
+</article>
+<article>
+<button class="cover food" aria-label="Read the Andaaz Se story"><div class="recipe"><small>FAMILY RECIPES &nbsp; / &nbsp; 01</small><b>Gajar ka halwa</b><div>“Thoda sa ghee”</div><hr>“Ek mutthi kaaju”<hr><svg viewBox="0 0 90 130"><path fill="#d86020" d="M23 44Q45 18 64 52Q59 77 8 122Q10 71 23 44Z"/><path fill="#4d7442" d="M43 36Q34 -10 54 4L55 32Q72 -9 79 14L61 33Q104 26 74 42L59 44Z"/><path stroke="#763b20" stroke-width="2" d="m19 60 13 6m-18 10 8 4m20 -4 8 4M29 93l6 3"/></svg></div></button>
+<small>Voice & AI &nbsp; / &nbsp; Dec 2026</small>
+<h3>Andaaz Se</h3><p>A family recipe archive that keeps “thoda sa ghee” in the cook’s own words.</p><div class="stack">React · Flask · AWS Lambda · DynamoDB</div>
+<div class="links"><button class="read">Build story →</button><a href="https://andaaz-se-r16b6t.amplify.app/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/winter-hacks">GitHub ↗</a></div>
+<dialog aria-label="Andaaz Se story"><button class="close" aria-label="Close">×</button>
+<small>Andaaz Se</small><h3>How much is “a little”?</h3><p>A voice note for gajar ka halwa might tell you to cook the carrots until they smell right. Turning that into an exact number of minutes would lose the most useful instruction.</p><h4>How it works</h4><p>Amazon Transcribe converts audio to text. A Strands agent structures the recipe while retaining the original Hinglish. Uncertain quantities get a suggested range and a sensory cue. A family member can then confirm a measurement and save it in DynamoDB.</p><p>I used Antigravity to help build the app for AWS Winter Hacks. The work continued through input validation, accessibility fixes and a Lambda deployment. Try the halwa example without recording anything.</p>
+<h4>From the commit history</h4><a class="step" href="https://github.com/Balrajukonne2629/winter-hacks/commit/f3b2b4d69182b318d12a70fcf2335699c9879c2b"><time>20 Dec 2026</time>Built the extraction flow ↗</a><a class="step" href="https://github.com/Balrajukonne2629/winter-hacks/commit/ff5ee4adab9e4f75dae708dbdb07c92a4fc13dfa"><time>20 Dec 2026</time>Handled oversized uploads and invalid input ↗</a><a class="step" href="https://github.com/Balrajukonne2629/winter-hacks/commit/bb73a5124d3e8c8db1fb1e5260b1077b860e87ed"><time>20 Dec 2026</time>Deployed the Flask backend on Lambda ↗</a>
+<div class="links"><a href="https://andaaz-se-r16b6t.amplify.app/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/winter-hacks">GitHub ↗</a></div></dialog>
+</article>
+<article>
+<button class="cover c1" aria-label="Read the Network Auditor story"><div class="audit"><small>● ● ●　 &nbsp; audit.log</small><b>Configuration audit</b>✓ &nbsp; Cisco IOS-XE parsed<br>✓ &nbsp; Controls mapped<br>✓ &nbsp; Report generated</div></button>
+<small>Security &nbsp; / &nbsp; Sep–Oct 2026</small>
+<h3>Network Auditor</h3><p>An offline audit tool that turns network configurations into findings a reviewer can trace.</p><div class="stack">FastAPI · Python · React · SQLite</div>
+<div class="links"><button class="read">Build story →</button><a href="https://balrajukonne2629.github.io/SIH2026-PS155/">Project site ↗</a><a href="https://github.com/Balrajukonne2629/SIH2026-PS155">GitHub ↗</a></div>
+<dialog aria-label="Network Auditor story"><button class="close" aria-label="Close">×</button>
+<small>Network Auditor</small><h3>Can a reviewer reproduce an AI-assisted audit?</h3><p>For Smart India Hackathon 2026, our team of six worked on auditing devices inside isolated networks. Every finding needed to be explainable without relying on an external service.</p><h4>How it works</h4><p>AI suggests mappings between controls and rules. A human approves them. Deterministic checks then evaluate configurations, including Cisco IOS-XE and Juniper Junos. Reviewers can inspect the results and export reports.</p><p>The project documents over 700 backend tests. The audit trail links entries by hash to make later changes detectable. The project site includes a technical walkthrough.</p>
+<h4>From the commit history</h4><a class="step" href="https://github.com/Balrajukonne2629/SIH2026-PS155/commit/bac046f2ee5dfe2052c893483c258d54077e6215"><time>20 Sept 2026</time>Expanded vendor ingestion ↗</a><a class="step" href="https://github.com/Balrajukonne2629/SIH2026-PS155/commit/7c4633835bf5f5a5e4e3921ef3f55b939a51f31e"><time>22 Sept 2026</time>Added editable audit reports ↗</a><a class="step" href="https://github.com/Balrajukonne2629/SIH2026-PS155/commit/905b07ce4bf52416ce97c1ceb1059b8b12bd0247"><time>23 Sept 2026</time>Integrated role-based review ↗</a><a class="step" href="https://github.com/Balrajukonne2629/SIH2026-PS155/commit/f9e099833c22437b0e00d365e045433854ba9f6b"><time>10 Oct 2026</time>Published a feature walkthrough ↗</a>
+<div class="links"><a href="https://balrajukonne2629.github.io/SIH2026-PS155/">Project site ↗</a><a href="https://github.com/Balrajukonne2629/SIH2026-PS155">GitHub ↗</a></div></dialog>
+</article>
+<article>
+<button class="cover space" aria-label="Read the Dead Signal story"><div class="signal"><small>CONSOLE 03 &nbsp; // &nbsp; CREW LINK</small><b>DEAD SIGNAL</b><svg viewBox="0 0 300 50"><path d="M0 25h45l12 -9 7 12 6 -22 6 37 8 -18h64l4 -8 9 18 8 -30 8 36 9 -16h55l5 -7 6 10 6 -4h42" fill="none" stroke="currentColor" stroke-width="3"/></svg>04:00 &nbsp; • &nbsp; SYSTEMS OFFLINE</div></button>
+<small>Multiplayer &nbsp; / &nbsp; Oct 2026</small>
+<h3>Dead Signal</h3><p>A four-minute co-op game where no player has enough information to fix the station alone.</p><div class="stack">React · Node.js · WebSockets</div>
+<div class="links"><button class="read">Build story →</button><a href="https://github.com/Balrajukonne2629/DEAD-SIGNAL">GitHub ↗</a></div>
+<dialog aria-label="Dead Signal story"><button class="close" aria-label="Close">×</button>
+<small>Dead Signal · Submitted to Handshake AI</small><h3>How do you make talking part of the game?</h3><p>Two to eight players share a damaged station. Each person sees a different console. To repair three systems before time runs out, players have to compare readings and coordinate their actions.</p><h4>How it works</h4><p>The server owns the clock, faults and scoring. It sends each browser only the readings that player can see. A fallback to HTTP long polling keeps the room working when a connection blocks WebSockets.</p><p>A round generator checks that each critical system has one matching fault. Tests also inspect player payloads to catch private readings leaking across consoles. The repository includes instructions for hosting a room locally.</p>
+<h4>From the commit history</h4><a class="step" href="https://github.com/Balrajukonne2629/DEAD-SIGNAL/commit/d223f304715d97797b6f2896831e8c77ff63d86b"><time>11 Oct 2026</time>Published the game and server together ↗</a>
+<div class="links"><a href="https://github.com/Balrajukonne2629/DEAD-SIGNAL">GitHub ↗</a></div></dialog>
+</article>
+<article>
+<button class="cover c0" aria-label="Read the Career Companion story"><div class="plan"><small>✦ &nbsp; Your learning roadmap</small><strong>Backend Developer</strong><span>30 days　　　 60 days　　　 90 days</span><i></i>Python　　　 REST APIs　　　 Deploy</div></button>
+<small>Applied AI &nbsp; / &nbsp; Jul–Nov 2026</small>
+<h3>Career Companion</h3><p>A five-stage career guide that turns a student’s skills into three possible paths and a 90-day plan.</p><div class="stack">React · Flask · IBM watsonx.ai</div>
+<div class="links"><button class="read">Build story →</button><a href="https://agentic-career-companion.balrajukonne.cv/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/agentic-career-companion">GitHub ↗</a></div>
+<dialog aria-label="Career Companion story"><button class="close" aria-label="Close">×</button>
+<small>Career Companion</small><h3>What should I learn after Python?</h3><p>During my IBM SkillsBuild internship with Edunet Foundation, I built a tool for students who have picked up skills but need a way to choose their next project. Input can be spoken or typed.</p><h4>How it works</h4><p>Python validates the profile, calculates readiness and compares the student’s skills against each role. IBM Granite explains the recommendations and drafts a phased learning plan. Local logic takes over if the model is unavailable.</p><p>I returned to the deployed app in November to improve the mobile layout. The earlier fixes tell a different part of the story, from converting speech to keeping a Flask session alive.</p>
+<h4>From the commit history</h4><a class="step" href="https://github.com/Balrajukonne2629/agentic-career-companion/commit/34d42d6ba32f861854545ba80661d49148f2ba45"><time>9 Jul 2026</time>Fixed speech input ↗</a><a class="step" href="https://github.com/Balrajukonne2629/agentic-career-companion/commit/55e2d24cfd7d3b47d6f4e6650af86d2e5485a652"><time>9 Jul 2026</time>Repaired session handling ↗</a><a class="step" href="https://github.com/Balrajukonne2629/agentic-career-companion/commit/0e5cec82dbba007c60fee6ecc7e46f5d6f758bd2"><time>9 Jul 2026</time>Reworked the roadmap card ↗</a><a class="step" href="https://github.com/Balrajukonne2629/agentic-career-companion/commit/5b4671e0181441641c3c42fca0438be0965aba88"><time>21 Nov 2026</time>Updated the responsive layout ↗</a>
+<div class="links"><a href="https://agentic-career-companion.balrajukonne.cv/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/agentic-career-companion">GitHub ↗</a></div></dialog>
+</article>
+<article>
+<button class="cover c2" aria-label="Read the Eventra story"><div class="ticket">✳ &nbsp; Eventra <hr><small>ADMIT ONE　 /　 CAMPUS FEST</small></div></button>
+<small>Campus life &nbsp; / &nbsp; Apr–Jun 2026</small>
+<h3>Eventra</h3><p>A place for college clubs to publish events, contact faculty and take team registrations.</p><div class="stack">Next.js · Express · MongoDB</div>
+<div class="links"><button class="read">Build story →</button><a href="https://eventra-platform.vercel.app/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/eventra-platform">GitHub ↗</a></div>
+<dialog aria-label="Eventra story"><button class="close" aria-label="Close">×</button>
+<small>Eventra</small><h3>What does the same event look like to two different people?</h3><p>I helped coordinate a technical event at Sudhee 2025. An organizer needs a way to communicate with faculty and manage registrations. A student needs to find an event and bring a team.</p><h4>How it works</h4><p>Sai Kushal M and I built separate organizer and student workflows around one event record. The API uses role-based access and JWT authentication. Organizers can email faculty through Nodemailer.</p><p>Deployment uncovered issues in API URLs, cross-origin requests and authentication. The repository tracks those fixes through a later database repair in June.</p>
+<h4>From the commit history</h4><a class="step" href="https://github.com/Balrajukonne2629/eventra-platform/commit/78173152aff4e1689220b4fb6b77e671c55951b5"><time>8 Apr 2026</time>Set up models and the database ↗</a><a class="step" href="https://github.com/Balrajukonne2629/eventra-platform/commit/98341c7d6d973be2448114a6a3808505622cbeab"><time>10 Apr 2026</time>Added authentication ↗</a><a class="step" href="https://github.com/Balrajukonne2629/eventra-platform/commit/78073147cadabffcb6466364dedc852305bce214"><time>17 Apr 2026</time>Fixed unauthorized requests ↗</a><a class="step" href="https://github.com/Balrajukonne2629/eventra-platform/commit/e106638dfe7da378908647522c7e8ff7308ef325"><time>16 Jun 2026</time>Repaired a database issue ↗</a>
+<div class="links"><a href="https://eventra-platform.vercel.app/">Live app ↗</a><a href="https://github.com/Balrajukonne2629/eventra-platform">GitHub ↗</a></div></dialog>
+</article></div></section><section id="journey"><div class="heading"><h2>My journey<span>.</span></h2><a href="https://leetcode.com/u/balrajukonne/">LeetCode ↗</a></div>
+<div class="bio"><div>
+<figure class="portrait"><img src="assets/balraju.png" alt="Balraju Konne" width="960" height="1088" loading="lazy"><figcaption>Balraju Konne</figcaption></figure>
+<h3>I just like building things.</h3>
+<p>My favorite part of a solo project is getting to build the whole thing myself. I can start with an idea, design the screens, write the code behind them and see if what I made is actually useful. That’s why there are so many projects on my GitHub.</p>
+<p>Hackathons give me a different kind of challenge. I’ve led most of the teams I’ve competed with, from a two-person team at CyberForge to a three-person team at the Meta PyTorch Hackathon.</p>
+<p>I study Information Technology at Chaitanya Bharathi Institute of Technology in Hyderabad.</p>
+<strong>B.E. Information Technology · 2024–2028</strong><p>Year 3 &nbsp; / &nbsp; Semester 6 &nbsp; / &nbsp; CGPA 8.4 out of 10</p>
+<a class="read" href="https://github.com/Balrajukonne2629/DSA_Practice">Read my problem-solving notes ↗</a></div>
+<ol><li><small>2024–25</small><h4>From school to CBIT</h4><p>After JNV Wargal and Intermediate MPC at Gowlidoddi, I joined CBIT. In 2025 I helped coordinate Sudhee, contributed during Hacktoberfest and earned the Oracle Cloud AI Foundations credential.</p><a href="https://github.com/Balrajukonne2629/CV">Early portfolio ↗</a></li>
+<li><small>Early 2026</small><h4>From pages to applications</h4><p>I started with a Java portfolio generator and web development labs. By April, Sai Kushal M and I were working on authentication and team registration for Eventra.</p><a href="https://github.com/Balrajukonne2629/eventra-platform">Eventra ↗</a></li>
+<li><small>March–April 2026</small><h4>Learning to evaluate AI</h4><p>I led a team of three to the national finals of the Meta PyTorch Hackathon. Our selection submission was Customer Support Triage, a simulated support desk where we tested how well AI agents could classify, route and resolve tickets.</p><a href="https://github.com/Balrajukonne2629/customer-support-env">Support Triage ↗</a></li>
+<li><small>July–November 2026</small><h4>Building beyond the first release</h4><p>I built Career Companion during my IBM SkillsBuild internship with Edunet Foundation. I returned to the app in November to improve the mobile layout.</p><a href="https://github.com/Balrajukonne2629/agentic-career-companion">Career Companion ↗</a></li>
+<li><small>September–October 2026</small><h4>Auditing offline networks</h4><p>Our six-person team cleared the internal round of Smart India Hackathon with a network auditor. We designed it so a reviewer could trace each finding back to a rule.</p><a href="https://github.com/Balrajukonne2629/SIH2026-PS155">Network Auditor ↗</a></li>
+<li id="cyberforge"><small>October–November 2026</small><h4>Leading a team of two</h4><p>I led our two-person team at CyberForge, organized by Mitigata and Hack2skill. One question I explored was how to keep a dashboard up to date without repeatedly checking databases where nothing had changed.</p><a href="https://github.com/Balrajukonne2629/CyberForge_Hackathon">Benchmark notes ↗</a></li>
+<li><small>December 2026</small><h4>Preserving family recipes</h4><p>For AWS Winter Hacks, I built Andaaz Se around a small detail I wanted to preserve. When the cook says “thoda sa,” the recipe should keep those words and let the family decide how much that means.</p><a href="https://github.com/Balrajukonne2629/winter-hacks">Andaaz Se ↗</a></li>
+<li><small>July 2026–present</small><h4>Rebuilding Roost with my team</h4><p>We built Windows and Android packages for the original app. By December we were tackling a new question. What should happen if two devices try to change the same study session?</p><a href="roost.html">See how Roost evolved ↗</a></li></ol></div></section>
+<section id="archive"><div class="heading"><h2>Project archive<span>.</span></h2><a href="https://github.com/Balrajukonne2629?tab=repositories">All repositories ↗</a></div>
+<p>More experiments, coursework and prototypes. Try the live projects or explore the source on GitHub.</p>
+<div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true">All</button><button aria-pressed="false">Product</button><button aria-pressed="false">Systems</button><button aria-pressed="false">AI & data</button><button aria-pressed="false">Practice</button><input type="search" aria-label="Search archive" placeholder="Search projects"></div>
+<div id="count" role="status"></div>
+<div id="catalog">
+<div data-tag="Product"><div><b>CareCircle</b><small>Product</small></div><span>Medication reminders, caregiver coordination and Telugu voice prompts for older adults.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/care-cricle" aria-label="CareCircle on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Product"><div><b>TutorDesk</b><small>Product</small></div><span>A Codebenders prototype for tutor invoices and UPI payments. Unfinished API integration documented in the README.</span><div class="destinations"><a class="demo" href="https://tutordesk-ace-builders.vercel.app/" aria-label="TutorDesk Prototype">Prototype ↗</a><a href="https://github.com/Balrajukonne2629/tutordesk-ace-builders" aria-label="TutorDesk on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Systems"><div><b>CyberForge</b><small>Systems</small></div><span>Compared event notifications with polling across 100 tenant databases. The clearest difference was work spent checking idle tenants.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/CyberForge_Hackathon" aria-label="CyberForge on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Systems"><div><b>LogAirlock</b><small>Systems</small></div><span>A Lovable prototype for checking AI alert triage against hidden instructions in synthetic logs.</span><div class="destinations"><a class="demo" href="https://airlock-guardian-ai.lovable.app/" aria-label="LogAirlock Live app">Live app ↗</a><a href="https://github.com/Balrajukonne2629/airlock-guardian-ai" aria-label="LogAirlock on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Product"><div><b>Nivaran</b><small>Product</small></div><span>A civic service prototype that follows a scholarship complaint from intake to appeal using simulated AI responses.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/CPGRAMS" aria-label="Nivaran on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Product"><div><b>NagarSeva</b><small>Product</small></div><span>Report a civic issue with a photo and location, then track it. Category prediction is simulated.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/Nagarseva" aria-label="NagarSeva on GitHub">GitHub ↗</a></div></div>
+<div data-tag="AI & data"><div><b>CineLocalAI</b><small>AI & data</small></div><span>A video dubbing pipeline with translation, speaker-aware synthesis and a Telugu speech fallback.</span><div class="destinations"><a class="demo" href="https://huggingface.co/datasets/balrajukonne/cinelocalai-gold-dataset" aria-label="CineLocalAI Dataset">Dataset ↗</a><a href="https://github.com/Balrajukonne2629/CineLocalAI" aria-label="CineLocalAI on GitHub">GitHub ↗</a></div></div>
+<div data-tag="AI & data"><div><b>AI Doc Generator</b><small>AI & data</small></div><span>Turns source code and project notes into documentation with Gemini and a cached Express API.</span><div class="destinations"><a class="demo" href="https://ai-doc-generator-theta.vercel.app/" aria-label="AI Doc Generator Live app">Live app ↗</a><a href="https://github.com/Balrajukonne2629/ai-doc-generator" aria-label="AI Doc Generator on GitHub">GitHub ↗</a></div></div>
+<div data-tag="AI & data"><div><b>BiasScope</b><small>AI & data</small></div><span>Upload hiring data to compare selection rates and representation across groups.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/BiasScope" aria-label="BiasScope on GitHub">GitHub ↗</a></div></div>
+<div data-tag="AI & data"><div><b>Learning Path Generator</b><small>AI & data</small></div><span>An early Gemini experiment that builds a learning roadmap from skills and goals.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/ai-learning-path-generator" aria-label="Learning Path Generator on GitHub">GitHub ↗</a></div></div>
+<div data-tag="AI & data"><div><b>Attendance Analyzer</b><small>AI & data</small></div><span>A Flask course project that uses a random forest to flag attendance risk.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/DataMining_Project" aria-label="Attendance Analyzer on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Systems"><div><b>Support Triage</b><small>Systems</small></div><span>An OpenEnv test environment for AI agents. Baseline scores fell from 0.71 on classification to 0.52 on full resolution.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/customer-support-env" aria-label="Support Triage on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Practice"><div><b>Problem-solving notes</b><small>Practice</small></div><span>C++ solutions grouped by pattern, with the intuition, steps and complexity written out.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/DSA_Practice" aria-label="Problem-solving notes on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Product"><div><b>Event Budget Planner</b><small>Product</small></div><span>Track expenses by category and see when an event goes over budget.</span><div class="destinations"><a class="demo" href="https://event-budget-planner.vercel.app/" aria-label="Event Budget Planner Live app">Live app ↗</a><a href="https://github.com/Balrajukonne2629/event-budget-planner" aria-label="Event Budget Planner on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Practice"><div><b>Portfolio Generator</b><small>Practice</small></div><span>An early Java web app with Servlets, JSP, live previews and PDF export.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/PortfolioGenerator" aria-label="Portfolio Generator on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Practice"><div><b>Web development lab</b><small>Practice</small></div><span>Weekly application development coursework at CBIT.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/EAD" aria-label="Web development lab on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Practice"><div><b>CovalentX exercises</b><small>Practice</small></div><span>HTML, CSS and JavaScript exercises collected during the CovalentX program.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/CovalentX_Tasks" aria-label="CovalentX exercises on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Product"><div><b>NayePankh</b><small>Product</small></div><span>A volunteer management portal built with React and Node.js.</span><div class="destinations"><a class="demo" href="https://nayepankh-foundation-jade.vercel.app/" aria-label="NayePankh Live app">Live app ↗</a><a href="https://github.com/Balrajukonne2629/nayepankh-foundation-task" aria-label="NayePankh on GitHub">GitHub ↗</a></div></div>
+<div data-tag="Practice"><div><b>PopX</b><small>Practice</small></div><span>A mobile account flow translated from an Adobe XD design into React screens.</span><div class="destinations"><a href="https://github.com/Balrajukonne2629/popx-react-assignment" aria-label="PopX on GitHub">GitHub ↗</a></div></div></div>
+</section>
+<section id="contact"><h2>Get in touch<span>.</span></h2><p>Have a question about a build or an idea to share?</p><a href="mailto:balrajukonne@gmail.com">balrajukonne@gmail.com ↗</a></section>
+</main>
+<footer>© Balraju Konne<a href="previous/index.html">Previous version</a><a href="https://github.com/Balrajukonne2629">GitHub ↗</a><a href="https://www.linkedin.com/in/balraju-konne">LinkedIn ↗</a><a href="#top">Back to top ↑</a></footer>
+<dialog id="game" aria-label="Snake"><button class="close" aria-label="Close">×</button><h3>Snake <small id="score"></small></h3><canvas width="300" height="300"></canvas><p aria-live="polite"></p><div><button>←</button><button>↑</button><button>↓</button><button>→</button></div></dialog>
+</body></html>
 
 
-  <!-- SCROLL PROGRESS BAR ── thin glowing line at top of screen -->
-  <div id="pb"></div>
-
-  <!-- CUSTOM CURSOR ── dot + trailing ring -->
-  <div class="cr" id="cr"></div>
-  <div class="ct" id="ct"></div>
-
-  <!-- AURORA BLOBS ── 3 drifting color blobs behind everything -->
-  <div class="aurora">
-    <div class="blob b1"></div>
-    <div class="blob b2"></div>
-    <div class="blob b3"></div>
-  </div>
-
-
-  <!-- ═══════════════════════════════════════════════════════
-       SECTION: NAV
-       → Floating pill navbar
-       EDIT: Add/remove links in <ul>, update email on .nav-cta
-  ════════════════════════════════════════════════════════ -->
-  <nav>
-    <a href="#hero" class="nav-logo">BK.</a>
-
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#achievements">Wins</a></li>
-      <li><a href="#education">Education</a></li>
-    </ul>
-
-    <a href="mailto:balrajukonne@gmail.com" class="nav-cta">Let's Talk →</a>
-  </nav>
-
-
-  <!-- ═══════════════════════════════════════════════════════
-       SECTION: HERO
-       ─────────────────────────────────────────────────────
-       WHERE TO EDIT WHAT:
-       • Status chip text  → <span> after .chip-dot
-       • Your name         → "Balraju" and "Konne" in .hero-name
-       • Role subtitle     → <strong> + rest of .hero-role
-       • Bio paragraph     → .hero-bio <p>
-       • CTA buttons       → href and text in .hero-acts
-       ─────────────────────────────────────────────────────
-       FLOATING BADGES (bottom-right):
-       • CGPA    → <span class="n">8.58</span>   ← UPDATE HERE
-       • LeetCode→ <span class="n">100+</span>
-       • Projects→ <span class="n">3</span>
-  ════════════════════════════════════════════════════════ -->
-  <section id="hero">
-    <div class="hero-in">
-
-      <!-- Status chip -->
-      <div class="hero-chip">
-        <span class="chip-dot"></span>
-        <span>B.Tech IT · CBIT · 2024–2028 · CGPA 8.37</span>
-                                    <!-- ↑ Update CGPA here too -->
-      </div>
-
-      <!-- Name -->
-      <h1 class="hero-name">
-        Balraju
-        <span class="name-last">Konne</span>
-      </h1>
-
-      <!-- Role tagline -->
-      <p class="hero-role">
-        <strong>MERN Stack Developer</strong> — building for the web,<br />
-        learning DSA, shipping real products.
-      </p>
-
-      <!-- Bio -->
-      <p class="hero-bio">
-        I'm a CS student who actually builds things. From full-stack event planners
-        to data analysis pipelines — I write code that works, then make it better.
-        Currently deep in the MERN stack while grinding LeetCode every day.
-      </p>
-
-      <!-- CTA Buttons -->
-      <div class="hero-acts">
-        <a href="#projects" class="btn btn-p">
-          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          See My Work
-        </a>
-        <a href="https://github.com/Balrajukonne2629" target="_blank" rel="noopener" class="btn btn-o">
-          <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          GitHub
-        </a>
-        <a href="https://leetcode.com/u/balrajukonne" target="_blank" rel="noopener" class="btn btn-o">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0z"/></svg>
-          LeetCode
-        </a>
-      </div>
-
-    </div>
-
-    <!-- Floating stat badges — bottom right -->
-    <div class="hero-badges">
-      <div class="mbadge"><span class="n">8.58</span><span>CGPA / 10</span></div>        <!-- ← UPDATE CGPA -->
-      <div class="mbadge"><span class="n">100+</span><span>LeetCode Problems</span></div>
-      <div class="mbadge"><span class="n">3</span><span>Projects Shipped</span></div>
-    </div>
-
-  </section>
-  <div class="divider"></div>
-
-
-  <!-- ═══════════════════════════════════════════════════════
-       SECTION: ABOUT
-       ─────────────────────────────────────────────────────
-       WHERE TO EDIT WHAT:
-       • Bio text   → the 3 <p> tags inside .about-text
-       • CGPA card  → <div class="sv">8.58</div>   ← UPDATE HERE
-       • LeetCode   → <div class="sv">100+</div>
-       • Projects   → <div class="sv">3</div>
-       • Certs      → <div class="sv">4+</div>
-  ════════════════════════════════════════════════════════ -->
-  <section id="about">
-    <div class="eyebrow">Who I Am</div>
-    <h2 class="sh sr">Curious by default.<br /><span class="gt">Builder by choice.</span></h2>
-
-    <div class="ag">
-
-      <!-- Left column: Bio paragraphs -->
-      <div class="about-text sr">
-        <p>
-          I'm <strong>Balraju Konne</strong> — a B.Tech IT student at <strong>CBIT, Hyderabad</strong>
-          with a genuine obsession for building software. I don't just study code. I ship it.
-        </p>
-        <p>
-          Right now I'm deep in the <em>MERN stack</em> — MongoDB, Express.js, React, Node.js —
-          building full-stack web apps while maintaining a strong DSA practice on
-          <em>LeetCode</em> (100+ problems). I believe both sides matter: design systems well
-          <strong>and</strong> solve problems efficiently.
-        </p>
-        <p>
-          From Student Coordinator at <strong>Sudhee 2025</strong> to a
-          <strong>Hacktoberfest participant</strong> — I thrive in environments that push me.
-          Ask me about my Event Budget Planner or Python data analysis project. I wrote every line.
-        </p>
-      </div>
-
-      <!-- Right column: Stat cards -->
-      <div class="acards sr">
-
-        <div class="scard glass">
-          <div class="iw">🎓</div>
-          <div>
-            <div class="sv">8.37</div>  <!-- ← UPDATE CGPA HERE -->
-            <div class="sd">CGPA at CBIT — B.Tech IT</div>
-          </div>
-        </div>
-
-        <div class="scard glass">
-          <div class="iw">⚡</div>
-          <div>
-            <div class="sv">100+</div>  <!-- ← Update LeetCode count -->
-            <div class="sd">LeetCode problems solved</div>
-          </div>
-        </div>
-
-        <div class="scard glass">
-          <div class="iw">🚀</div>
-          <div>
-            <div class="sv">3</div>     <!-- ← Update project count -->
-            <div class="sd">Full projects on GitHub</div>
-          </div>
-        </div>
-
-        <div class="scard glass">
-          <div class="iw">🏅</div>
-          <div>
-            <div class="sv">5+</div>    <!-- ← Update cert count -->
-            <div class="sd">Industry certifications</div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-  <div class="divider"></div>
-
-
-  <!-- ═══════════════════════════════════════════════════════
-       SECTION: SKILLS
-       ─────────────────────────────────────────────────────
-       WHERE TO EDIT WHAT:
-       • Add skill    → add <span class="pill">SkillName</span> in the right row
-       • Highlight    → use <span class="pill f">SkillName</span>  (f = featured/cyan)
-       • Remove       → delete the <span class="pill"> line
-       • New row      → copy a full .sk-row block, change .sk-lbl and pills
-  ════════════════════════════════════════════════════════ -->
-  <section id="skills">
-    <div class="eyebrow">Tech Stack</div>
-    <h2 class="sh sr">What I work with.</h2>
-
-    <div class="sl">
-
-      <!-- SKILLS ROW: Languages -->
-      <div class="sk-row glass sr">
-        <div class="sk-lbl">Languages</div>
-        <div class="pills">
-          <span class="pill f">Java</span>
-          <span class="pill f">JavaScript</span>
-          <span class="pill f">Python</span>
-          <span class="pill">C</span>
-          <span class="pill">C++</span>
-        </div>
-      </div>
-
-      <!-- SKILLS ROW: MERN Stack & Web -->
-      <div class="sk-row glass sr">
-        <div class="sk-lbl">MERN Stack &amp; Web</div>
-        <div class="pills">
-          <span class="pill f">React</span>
-          <span class="pill f">Node.js</span>
-          <span class="pill f">Express.js</span>
-          <span class="pill f">MongoDB</span>
-          <span class="pill">REST APIs</span>
-          <span class="pill">HTML5</span>
-          <span class="pill">CSS3</span>
-        </div>
-      </div>
-
-      <!-- SKILLS ROW: CS Concepts -->
-      <div class="sk-row glass sr">
-        <div class="sk-lbl">CS Concepts</div>
-        <div class="pills">
-          <span class="pill f">Data Structures &amp; Algorithms</span>
-          <span class="pill">Object-Oriented Programming</span>
-          <span class="pill">DBMS</span>
-          <span class="pill">Web Development</span>
-        </div>
-      </div>
-
-      <!-- SKILLS ROW: Tools -->
-      <div class="sk-row glass sr">
-        <div class="sk-lbl">Tools</div>
-        <div class="pills">
-          <span class="pill">Git</span>
-          <span class="pill">GitHub</span>
-          <span class="pill">VS Code</span>
-          <span class="pill">Java Servlets</span>
-          <span class="pill">JSP</span>
-          <span class="pill">Pandas</span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-  <div class="divider"></div>
-
-
-  <!-- ═══════════════════════════════════════════════════════
-       SECTION: PROJECTS
-       ─────────────────────────────────────────────────────
-       WHERE TO EDIT WHAT:
-       • Project name     → .pname
-       • Short description→ .pdesc
-       • Bullet points    → each <li> inside .pbulls
-       • Tech tags        → each .ptag inside .ptags
-       • GitHub link      → href on the .plnk anchor tag
-       • Add a project    → copy a PROJECT CARD block, paste after last one, change pnum to 04
-  ════════════════════════════════════════════════════════ -->
-  <section id="projects">
-    <div class="eyebrow">Work</div>
-    <h2 class="sh sr">Things I've built <span class="gt">&amp; shipped.</span></h2>
-
-    <div class="pg">
-
-      <!-- ─── PROJECT CARD 01 ─────────────────────────── -->
-      <div class="pcard glass sr">
-        <div class="phdr">
-          <span class="pnum">01 / Featured</span>
-          <div class="plnks">
-            <a href="https://github.com/Balrajukonne2629/event-budget-planner" target="_blank" rel="noopener" class="plnk" title="GitHub">
-              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="pname">Event Budget Planner</div>
-        <p class="pdesc">Full-stack MERN app to plan events, estimate budgets, and manage guest details end-to-end.</p>
-        <ul class="pbulls">
-          <li>REST APIs with Node.js + Express for event &amp; guest CRUD operations</li>
-          <li>MongoDB for persistent storage across sessions</li>
-          <li>React frontend with real-time budget calculation</li>
-        </ul>
-        <div class="ptags">
-          <span class="ptag">React</span>
-          <span class="ptag">Node.js</span>
-          <span class="ptag">Express</span>
-          <span class="ptag">MongoDB</span>
-        </div>
-      </div>
-      <!-- ─── END PROJECT CARD 01 ────────────────────── -->
-
-      <!-- ─── PROJECT CARD 02 ─────────────────────────── -->
-      <div class="pcard glass sr">
-        <div class="phdr">
-          <span class="pnum">02</span>
-          <div class="plnks">
-            <a href="https://github.com/Balrajukonne2629/PortfolioGenerator" target="_blank" rel="noopener" class="plnk" title="GitHub">
-              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="pname">Portfolio Generator</div>
-        <p class="pdesc">Dynamic web app that auto-generates styled portfolio pages from user inputs using server-side Java.</p>
-        <ul class="pbulls">
-          <li>Server-side rendering with Java Servlets and JSP</li>
-          <li>Custom form handling and templating logic</li>
-          <li>Clean responsive output pages</li>
-        </ul>
-        <div class="ptags">
-          <span class="ptag">Java</span>
-          <span class="ptag">Servlets</span>
-          <span class="ptag">JSP</span>
-        </div>
-      </div>
-      <!-- ─── END PROJECT CARD 02 ────────────────────── -->
-
-      <!-- ─── PROJECT CARD 03 ─────────────────────────── -->
-      <div class="pcard glass sr">
-        <div class="phdr">
-          <span class="pnum">03</span>
-          <div class="plnks">
-            <a href="https://github.com/Balrajukonne2629/EDAV_Project" target="_blank" rel="noopener" class="plnk" title="GitHub">
-              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="pname">Recipe Popularity Analysis</div>
-        <p class="pdesc">EDA project studying what makes recipes popular — ratings, prep time, and complexity as variables.</p>
-        <ul class="pbulls">
-          <li>Data wrangling and analysis using Pandas</li>
-          <li>Statistical exploration of recipe dataset patterns</li>
-          <li>Visualisations to surface trends and correlations</li>
-        </ul>
-        <div class="ptags">
-          <span class="ptag">Python</span>
-          <span class="ptag">Pandas</span>
-          <span class="ptag">Data Analysis</span>
-        </div>
-      </div>
-      <!-- ─── END PROJECT CARD 03 ────────────────────── -->
-
-    </div>
-  </section>
-  <div class="divider"></div>
-
-
-  <!-- ═══════════════════════════════════════════════════════
-       SECTION: ACHIEVEMENTS
-       ─────────────────────────────────────────────────────
-       WHERE TO EDIT WHAT:
-       • Title       → .atit
-       • Description → .asub
-       • Emoji       → .aicon
-       • Add new     → copy any .acard block and paste inside .ag2
-  ════════════════════════════════════════════════════════ -->
-  <section id="achievements">
-    <div class="eyebrow">Highlights</div>
-    <h2 class="sh sr">Things I'm <span class="gt">proud of.</span></h2>
-
-    <div class="ag2">
-
-      <div class="acard glass sr">
-        <div class="aicon">🔥</div>
-        <div>
-          <div class="atit">50 Days LeetCode Badge</div>
-          <div class="asub">Earned in 2025 for consistent daily practice. 100+ problems across arrays, hashing, strings, recursion &amp; sorting.</div>
-        </div>
-      </div>
-
-      <div class="acard glass sr">
-        <div class="aicon">🌐</div>
-        <div>
-          <div class="atit">Hacktoberfest 2025</div>
-          <div class="asub">Participated in Hacktoberfest2025 Hackathon conducted by CBIT — open source &amp; collaboration.</div>
-        </div>
-      </div>
-
-      <div class="acard glass sr">
-        <div class="aicon">🎙️</div>
-        <div>
-          <div class="atit">Student Coordinator — Sudhee 2025</div>
-          <div class="asub">Served as coordinator for a technical event at CBIT's annual tech fest, managing participants &amp; logistics.</div>
-        </div>
-      </div>
-
-      <div class="acard glass sr">
-        <div class="aicon">☁️</div>
-        <div>
-          <div class="atit">Oracle Cloud AI Certified</div>
-          <div class="asub">OCI 2025 AI Foundations Associate. Also certified via GUVI &amp; NPTEL Python programs.</div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-  <div class="divider"></div>
-
-
-  <!-- ═══════════════════════════════════════════════════════
-       SECTION: EDUCATION
-       ─────────────────────────────────────────────────────
-       WHERE TO EDIT WHAT:
-       • CGPA          → <span class="hl">CGPA: 8.58 / 10</span>   ← UPDATE HERE
-       • 12th score    → <span class="hl">96%</span>
-       • Year range    → .ebadge text
-       • College name  → .eschool text
-       • Add new entry → copy any .eentry block and paste inside .etrack
-  ════════════════════════════════════════════════════════ -->
-  <section id="education">
-    <div class="eyebrow">Background</div>
-    <h2 class="sh sr">Where I come from.</h2>
-
-    <div class="etrack">
-
-      <!-- EDUCATION: B.Tech ──────────────────────────── -->
-      <div class="eentry">
-        <div class="ebadge">2024 — 2028</div>
-        <div class="eschool">Chaitanya Bharathi Institute of Technology (CBIT)</div>
-        <div class="edet">
-          B.E – Information Technology &nbsp;·&nbsp;
-          <span class="hl">CGPA: 8.37 / 10</span>  <!-- ← UPDATE CGPA HERE -->
-          &nbsp;·&nbsp; Hyderabad, Telangana
-        </div>
-      </div>
-
-      <!-- EDUCATION: Intermediate ────────────────────── -->
-      <div class="eentry">
-        <div class="ebadge">2022 — 2024</div>
-        <div class="eschool">Telangana Social Welfare Residential Junior College</div>
-        <div class="edet">
-          Intermediate · MPC &nbsp;·&nbsp;
-          <span class="hl">96%</span>               <!-- ← Update if needed -->
-          &nbsp;·&nbsp; Gowlidoddi
-        </div>
-      </div>
-
-      <!-- EDUCATION: School ──────────────────────────── -->
-      <div class="eentry">
-        <div class="ebadge">2018 — 2022</div>
-        <div class="eschool">Jawahar Navodaya Vidyalaya (JNV)</div>
-        <div class="edet">Secondary School &nbsp;·&nbsp; Wargal, Medak District</div>
-      </div>
-
-    </div>
-  </section>
-  <div class="divider"></div>
-
-
-  <!-- ═══════════════════════════════════════════════════════
-       SECTION: CERTIFICATIONS
-       ─────────────────────────────────────────────────────
-       WHERE TO EDIT WHAT:
-       • Issuer  → .ciss  (shown in gold)
-       • Name    → .cname
-       • Status  → .ccheck  (default: "✓ Verified")
-       • Add new → copy any .citem block and paste inside .cg
-  ════════════════════════════════════════════════════════ -->
-  <section id="certifications">
-    <div class="eyebrow">Credentials</div>
-    <h2 class="sh sr">Certified &amp; <span class="gt">still learning.</span></h2>
-
-    <div class="cg">
-
-      <div class="citem glass sr">
-        <div class="ciss">Oracle</div>
-        <div class="cname">Oracle Cloud Infrastructure 2025 — AI Foundations Associate</div>
-        <div class="ccheck">✓ Verified</div>
-      </div>
-
-      <div class="citem glass sr">
-        <div class="ciss">HCL</div>
-        <div class="cname">AI Impact Summit Buildathon</div>
-        <div class="ccheck">✓ Verified</div>
-      </div>
-      
-      <div class="citem glass sr">
-        <div class="ciss">Saylor University</div>
-        <div class="cname">PRDV401:Introduction to JavaScript I</div>
-        <div class="ccheck">✓ Verified</div>
-      </div>
-
-      <div class="citem glass sr">
-        <div class="ciss">GUVI</div>
-        <div class="cname">Foundations of Programming with Python</div>
-        <div class="ccheck">✓ Verified</div>
-      </div>
-
-      <div class="citem glass sr">
-        <div class="ciss">NPTEL / IIT</div>
-        <div class="cname">Programming, Data Structures &amp; Algorithms using Python</div>
-        <div class="ccheck">✓ Verified</div>
-      </div>
-
-    </div>
-  </section>
-  <div class="divider"></div>
-
-
-  <!-- ═══════════════════════════════════════════════════════
-       SECTION: CONTACT
-       ─────────────────────────────────────────────────────
-       • Email   → href="mailto:..." and .cval text on Email row
-       • LinkedIn→ href on LinkedIn row
-       • GitHub  → href on GitHub row
-       • LeetCode→ href on LeetCode row
-       • Phone   → href="tel:..." and .cval text on Phone row
-       • Add row → copy any .crow block and paste inside .clinks
-  ════════════════════════════════════════════════════════ -->
-  <section id="contact">
-    <div class="eyebrow">Get In Touch</div>
-    <h2 class="sh sr" style="text-align: center;">
-      Open to internships,<br />
-      <span class="gt">collabs &amp; cool problems.</span>
-    </h2>
-
-    <div class="ccard glass sr">
-      <p class="ctag">Let's build something together.</p>
-      <p class="csub">Whether you have an internship opportunity, a project idea, or just want to connect — my inbox is always open.</p>
-
-      <div class="clinks">
-
-        <!-- Email -->
-        <a href="mailto:balrajukonne@gmail.com" class="crow">
-          <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
-          <span class="clbl">Email</span>
-          <span class="cval">balrajukonne@gmail.com</span>
-          <span class="carr">→</span>
-        </a>
-
-        <!-- LinkedIn -->
-        <a href="https://www.linkedin.com/in/balrajukonne-319247348" target="_blank" rel="noopener" class="crow">
-          <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-          <span class="clbl">LinkedIn</span>
-          <span class="cval">balrajukonne-319247348</span>
-          <span class="carr">→</span>
-        </a>
-
-        <!-- GitHub -->
-        <a href="https://github.com/Balrajukonne2629" target="_blank" rel="noopener" class="crow">
-          <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          <span class="clbl">GitHub</span>
-          <span class="cval">Balrajukonne2629</span>
-          <span class="carr">→</span>
-        </a>
-
-        <!-- LeetCode -->
-        <a href="https://leetcode.com/u/balrajukonne" target="_blank" rel="noopener" class="crow">
-          <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0z"/></svg>
-          <span class="clbl">LeetCode</span>
-          <span class="cval">balrajukonne</span>
-          <span class="carr">→</span>
-        </a>
-
-        <!-- Phone -->
-        <a href="tel:6300361060" class="crow">
-          <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6.09 6.09l1.08-.82a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <span class="clbl">Phone</span>
-          <span class="cval">+91 6300361060</span>
-          <span class="carr">→</span>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ═══════════════════════════════════════════════════════
-       FOOTER
-       → Edit your name, college, and year here
-  ════════════════════════════════════════════════════════ -->
-  <footer>
-    <p>Designed &amp; coded by <strong>Balraju Konne</strong></p>
-    <span>CBIT · B.Tech IT · Hyderabad</span>
-    <span>© 2026</span>
-  </footer>
-
-
-  <!-- ═══════════════════════════════════════════════════════
-                         JAVASCRIPT
-       → Handles: scroll bar, cursor, reveal animations, stagger delays
-  ════════════════════════════════════════════════════════ -->
-  <script>
-
-    // Scroll progress bar
-    const pb = document.getElementById('pb');
-    window.addEventListener('scroll', () => {
-      const pct = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
-      pb.style.width = pct + '%';
-    });
-
-    // Custom cursor — dot follows instantly, ring lags behind
-    const cr = document.getElementById('cr');
-    const ct = document.getElementById('ct');
-    let mx = 0, my = 0, tx = 0, ty = 0;
-
-    document.addEventListener('mousemove', e => {
-      mx = e.clientX; my = e.clientY;
-      cr.style.left = mx + 'px';
-      cr.style.top  = my + 'px';
-    });
-
-    (function loop() {
-      tx += (mx - tx) * 0.1;
-      ty += (my - ty) * 0.1;
-      ct.style.left = tx + 'px';
-      ct.style.top  = ty + 'px';
-      requestAnimationFrame(loop);
-    })();
-
-    document.querySelectorAll('a, button, .glass').forEach(el => {
-      el.addEventListener('mouseenter', () => { cr.style.width = '14px'; cr.style.height = '14px'; ct.style.width = '44px'; ct.style.height = '44px'; });
-      el.addEventListener('mouseleave', () => { cr.style.width = '8px';  cr.style.height = '8px';  ct.style.width = '32px'; ct.style.height = '32px'; });
-    });
-
-    // Scroll reveal — adds class 'vis' when element enters viewport
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('vis'); });
-    }, { threshold: 0.1 });
-
-    document.querySelectorAll('.sr, .eentry').forEach(el => io.observe(el));
-
-    // Stagger entrance delays
-    ['.sk-row', '.pcard', '.acard', '.citem', '.scard'].forEach(sel => {
-      document.querySelectorAll(sel).forEach((el, i) => { el.style.transitionDelay = `${i * 0.08}s`; });
-    });
-
-    document.querySelectorAll('.eentry').forEach((el, i) => { el.style.transitionDelay = `${i * 0.12}s`; });
-
-  </script>
-
-</body>
-</html>

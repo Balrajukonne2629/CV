@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rebuilding Roost — Balraju Konne</title>
+<meta name="description" content="Five versions of a student workspace, a fresh build and the challenge of synchronizing one study session across devices.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css?v=3.0.0">
+</head>
+<body class="case" id="top">
+<header><nav><a class="logo" href="index.html" aria-label="Balraju Konne home">BK<span>.</span></a><a href="index.html#work">← All work</a><a class="contact-link" href="index.html#contact">Contact ↗</a></nav></header>
+<main>
+<div class="intro">
+<small>Case study &nbsp; / &nbsp; Windows + Android &nbsp; / &nbsp; In development</small>
+<h1>Rebuilding Roost<span>.</span></h1>
+<p>Start studying on a laptop. Take a break on a phone. When you get back to the laptop, which device knows how much time you’ve actually studied?</p>
+</div>
+<figure class="showcase">
+<div class="study"><img src="assets/roost-dashboard.png" alt="Roost dashboard with a weekly goal and three teammates showing different study states"><img src="assets/roost-timer.png" alt="Mobile focus timer with a subject field, checkpoints and team presence"></div>
+<figcaption>Dashboard and focus timer from the rebuild, captured with test accounts. <a href="assets/roost-dashboard.png">Desktop ↗</a> <a href="assets/roost-timer.png">Mobile ↗</a></figcaption>
+</figure>
+<section><h2>Why start over<span>?</span></h2><div>
+<p>Our first app gave small study groups a timer, shared tasks and a place for notes. We kept improving it through five documented versions. By v5 we had packaged it for both Windows and Android.</p>
+<p>The next step was to let a student belong to several groups. A student might work on a project with one team and prepare for exams with another. Switching teams shouldn’t move a running session or count the same hour twice.</p>
+<h4>My part</h4>
+<p>I used what I’d learned from the first app to decide what we needed to change. I worked through architecture options with LLMs and used coding agents to help implement the rebuild. One choice we made was to keep the timer attached to the team where it started, even when the student switches views.</p>
+</div></section>
+<section><h2>Five versions<span>.</span></h2><div>
+<small>Original app &nbsp; / &nbsp; 2026</small>
+<ol class="versions">
+<li><b>v1.0</b><time>25 July</time><p>We brought the study timer, team presence, offline sync and a searchable library into one workspace.</p></li>
+<li><b>v2.1</b><time>26 July</time><p>We added the first automated test suite, Android notifications and the foundations for study analytics.</p></li>
+<li><b>v4.0</b><time>18 August</time><p>We integrated the Tauri desktop client and added audible checkpoints during study sessions.</p></li>
+<li><b>v4.2</b><time>22 August</time><p>We fixed a timer problem caused by expired logins and introduced Android home screen widgets.</p></li>
+<li><b>v5.0</b><time>14 October</time><p>Students could correct past sessions and see focus time with breaks deducted. The build record reports 259 passing automated tests. Physical Android testing was still pending at that point.</p></li>
+</ol>
+<a class="read" href="https://github.com/Balrajukonne2629/Roost">Original app on GitHub ↗</a></div></section>
+<section><h2>One timer, two devices<span>.</span></h2><div>
+<p>In the rebuild, the server tracks one active study session per student. Each action carries the last event number the device saw. That lets the server spot an old instruction arriving late.</p>
+<div class="example">
+<small>Interactive example · simulated</small>
+<div class="devices"><div>Laptop<b></b></div><div>Phone<b></b></div></div>
+<p aria-live="polite" id="result">Both devices show the same session. The laptop is about to lose its connection.</p>
+<button class="primary" id="advance">Take a break on the phone →</button>
+</div>
+<p>This check matters because reconnecting a device should never silently undo a more recent choice. The app needs to show the latest state and let the student decide what to do next.</p>
+</div></section>
+<section><h2>Still in progress<span>.</span></h2><div>
+<small>Rebuild notes &nbsp; / &nbsp; December 2026</small>
+<p>We’re working on what happens when someone starts a timer from the Android widget before the app connects. If the server still says “idle,” opening the app can overwrite the local start. The next check is whether the session survives reopening and reconnecting.</p>
+<p>The rebuild is under development. The screenshots show test sessions, and public downloads are still planned.</p>
+<a class="read" href="index.html#work">← Explore the other projects</a></div></section>
+</main>
+<footer>Balraju Konne<a href="index.html#contact">Get in touch ↗</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const steps = [
+ ['Studying · 1','Studying · 1','Both devices show the same session. The laptop is about to lose its connection.','Take a break on the phone →'],
+ ['Studying · 1','On break · 2','The server records the break. The laptop still has the older view.','Send stop from the laptop →'],
+ ['Out of date · 1','On break · 2','The server rejects the old stop request. The break stays active.','Refresh the laptop →'],
+ ['On break · 2','On break · 2','Both devices agree. The student can choose whether to resume or stop.','Replay example ↻']
+]
+let step = 0
+const next = document.querySelector('#advance')
+function render(){
+  const [laptop, phone, message, action] = steps[step]
+  const views = document.querySelectorAll('.devices b')
+  views[0].textContent = laptop
+  views[1].textContent = phone
+  document.querySelector('#result').textContent = message
+  next.textContent = action
+}
+next.onclick = () => { step = (step+1)%steps.length; render() }
+render()
+</script>
+</body></html>
